@@ -1,0 +1,40 @@
+# Node.js dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Optional IDE files
+.vscode/
+.idea/
+
+# Build output
+dist/
+
+# Database files
+*.sqlite
+*.db
+
+# Misc
+*.tgz
+
+# Coverage
+coverage/
+
+# Others
+*.swp
+*.swo
+
+# Ignore database folder backups
+/database/*.bak
